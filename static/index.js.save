@@ -1,0 +1,25 @@
+import fetchPosts from "./modules/fetchPosts.js";
+import insertPostsInUl from "./modules/insertPostsInUl.js";
+
+ const posts_ul      = document.getElementById("posts_ul");
+ const submit_button = document.getElementById("submit_button");
+ const post_textarea = document.getElementById("post_textarea");
+
+
+ let posts = [];
+
+ async function showData () {
+
+     const response = await fetchPosts();
+
+     if (response.success) {
+
+         insertPostsInUl(posts_ul, );
+
+     }
+
+
+ }
+
+setTimeout(() => showData(), 3000)
+
